@@ -1,0 +1,18 @@
+{
+  "id": "library-of-ruina",
+  "name": "LIBRARY OF RUINA",
+  "author": "runegunmodloader · built-in",
+  "description": "Ruina floor-based battle music, playable Library wardens, books, Key Pages, and E.G.O. systems.",
+  "version": 1,
+  "repo": "https://github.com/sixhypen6/library-of-ruina",
+  "glyph": "◊",
+  "color": "#8b5cf6",
+  "tags": [
+    "gameplay",
+    "audio",
+    "characters",
+    "library",
+    "enemies"
+  ],
+  "coopRequired": true
+}
