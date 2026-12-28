@@ -252,5 +252,5 @@ known fields. v1 saves (`pages: {id: true}`) migrate to `owned` copy counts.
 
 - `assets/` is the source of truth; base edits are allowed for cross-cutting
   features, but discrete Library content lives in this mod.
-- Only the mod's entry calls `ModAPI.registerBundled`.
+- The mod's `scripts/main.js` runs directly with `ModAPI` in scope (no `registerBundled` wrapper).
 - Existing saves must not break: every new `Meta` field is optional.
